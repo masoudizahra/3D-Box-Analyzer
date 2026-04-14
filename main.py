@@ -3,7 +3,7 @@ import numpy as np
 import os
 
 # --- Configuration & Constants ---
-DEVELOPER = "Zahra Masoudi"  # <-- Replace with your actual name
+DEVELOPER = "Zahra Masoudi"  
 HEIGHT_THRESHOLD = 185.0  # Maximum acceptable height in mm
 
 print(f"--- 3D Object Fitment Analyzer v2.1 ---")
